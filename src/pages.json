@@ -1,0 +1,49 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+    }
+  },
+  "globalStyle": {
+    "backgroundColor": "#F8F8F8",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "FotoCraft"
+  },
+  "pages": [
+    {
+      "path": "pages/tabbar/home/index",
+      "style": {
+        "navigationBarTitleText": "FotoCraft",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "tabBar": {
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "color": "#474747",
+    "list": [
+      {
+        "iconPath": "static/tabbar/home.png",
+        "pagePath": "pages/tabbar/home/index",
+        "selectedIconPath": "static/tabbar/home-active.png",
+        "text": "首页"
+      },
+      {
+        "iconPath": "static/tabbar/mine.png",
+        "pagePath": "pages/tabbar/mine/index",
+        "selectedIconPath": "static/tabbar/mine-active.png",
+        "text": "我的"
+      }
+    ],
+    "selectedColor": "#3B8DFF"
+  }
+}
